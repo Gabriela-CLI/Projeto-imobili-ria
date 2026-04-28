@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamSpace - Contato</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="cabecalho-container">
+            <h1 class="logo">DreamSpace - Imobiliária</h1>
+            <nav class="menu-principal">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="casas.html">Casas</a></li>
+                <li><a href="apto.html">Apartamentos</a></li>
+                <li><a href="aluguel.html">Aluguel</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <div>
+            <h2 class="destaque-titulo">Como podemos te ajudar?</h2>
+            <p>Aqui na DreamSpace trabalhamos da melhor forma para realizar seu sonho de ter o cantinho próprio.Em caso de dúvidas, sugestões, reclamações ou para obter suporte, venha nos visitar ou preencha o formulário abaixo!</p>
+        </div>
+        <div class="form-container">
+            <div class="card-form">
+            <h3 class="titulo">Entre em contato para mais informações!</h2>
+            <p>manda a mensagem ae</p>
+            <br>
+
+            <form>
+            <fieldset>
+                <input type="text" for="name" placeholder="Nome" required>
+                <input type="text" for="lastname" placeholder="Sobrenome" required>
+                <input type="email" for="email" placeholder="E-mail" required>
+                <input type="number" for="tel" placeholder="DDD + Telefone">
+                <select name="departamento" id="departamento">
+                <option value="depart" selected>Selecione um departamento (*)</option>
+                <option value="Adm">Administrativo</option>
+                <option value="Locacao">Locação</option>
+                <option value="Venda">Vendas</option>
+                <option value="Ouvidoria">Ouvidoria</option>
+                <option value="Outros">Outros</option>
+                </select>
+                <div class="contato">
+                <label for="contato">Desejo receber contato por:</label>
+                <input type="checkbox" id="contato" name="contato" value="whatsapp">
+                <label for="contato">Whatsapp</label>
+                <input type="checkbox" id="contato" name="contato" value="tel">
+                <label for="contato">Telefone</label>
+                <input type="checkbox" id="contato" name="contato" value="email">
+                <label for="contato">Email</label>
+                </div>
+                <br><br>
+                <textarea name="msg" id="msg" placeholder="Como podemos lhe ajudar?" rows="5"></textarea>
+                <br>
+                <button type="submit" class="btn">Enviar</button>
+            </fieldset>
+        </form>
+        </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>DreamSpace &copy 2026 - Sua tentativa de imobiliária</p>
+
+    </footer>
+    
+</body>
+</html>
